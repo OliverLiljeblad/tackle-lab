@@ -5,3 +5,4 @@
 - [x] Add both upstream references in the app and documentation.
 - [ ] Post to the user's GitHub — blocked until the user connects GitHub in Project settings → Git; agent tools cannot activate Git sync.
 - [x] Test upload, playback, notes persistence, library selection, export, and the honest unconnected result as a temporary coach; check desktop and mobile.
+- [x] Add real Kaggle TackleNet clips 044 and 060; verify playback, seeking, frame stepping, library selection, and phone layout without sign-in.

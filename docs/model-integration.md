@@ -1,7 +1,7 @@
 # TackleLab model integration
 
 ## What works now
-Coaches can sign in, upload private MP4/MOV/WebM clips up to 50 MB, replay footage, scrub the timeline, preview adjacent frames, save notes, search their library, and export a JSON review. Uploaded clips and notes persist in Lovable Cloud. The first-contact request verifies clip ownership and returns `not_connected` honestly. Illustrative samples are neither real clips nor predictions.
+Coaches can sign in, upload private MP4/MOV/WebM clips up to 50 MB, replay footage, scrub the timeline, preview adjacent frames, save notes, search their library, and export a JSON review. Uploaded clips and notes persist in Lovable Cloud. The first-contact request verifies clip ownership and returns `not_connected` honestly. Two real public TackleNet clips are available for playback without signing in; neither has a model prediction. See [sample provenance](tacklenet-samples.md).
 
 ## Research sources
 - GRAZE: https://github.com/kddresearch/TackleStudy_CVSports_GRAZE
