@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as IntegrationsRouteImport } from './routes/integrations'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as SafetyGuideRouteImport } from './routes/safety-guide'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,18 +35,25 @@ const ResetPasswordRoute = ResetPasswordRouteImport.update({
   path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SafetyGuideRoute = SafetyGuideRouteImport.update({
+  id: '/safety-guide',
+  path: '/safety-guide',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/integrations': typeof IntegrationsRoute
   '/library': typeof LibraryRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/safety-guide': typeof SafetyGuideRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/integrations': typeof IntegrationsRoute
   '/library': typeof LibraryRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/safety-guide': typeof SafetyGuideRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -53,13 +61,21 @@ export interface FileRoutesById {
   '/integrations': typeof IntegrationsRoute
   '/library': typeof LibraryRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/safety-guide': typeof SafetyGuideRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/integrations' | '/library' | '/reset-password'
+  fullPaths:
+    '/' | '/integrations' | '/library' | '/reset-password' | '/safety-guide'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/integrations' | '/library' | '/reset-password'
-  id: '__root__' | '/' | '/integrations' | '/library' | '/reset-password'
+  to: '/' | '/integrations' | '/library' | '/reset-password' | '/safety-guide'
+  id:
+    | '__root__'
+    | '/'
+    | '/integrations'
+    | '/library'
+    | '/reset-password'
+    | '/safety-guide'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +83,7 @@ export interface RootRouteChildren {
   IntegrationsRoute: typeof IntegrationsRoute
   LibraryRoute: typeof LibraryRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
+  SafetyGuideRoute: typeof SafetyGuideRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +116,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/safety-guide': {
+      id: '/safety-guide'
+      path: '/safety-guide'
+      fullPath: '/safety-guide'
+      preLoaderRoute: typeof SafetyGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -107,6 +131,7 @@ const rootRouteChildren: RootRouteChildren = {
   IntegrationsRoute: IntegrationsRoute,
   LibraryRoute: LibraryRoute,
   ResetPasswordRoute: ResetPasswordRoute,
+  SafetyGuideRoute: SafetyGuideRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

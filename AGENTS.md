@@ -35,3 +35,4 @@ use the editor.
 - Public dataset samples use attributed CDN video assets and the same real video player as private uploads; keep dataset annotations separate from model predictions.
 - Validate model output using the shared discriminated contract; an unavailable service is not a negative contact prediction.
 - Share workspace presentation across overview and library routes; model documentation belongs to the integrations route.
+- Keep the sourced SATT educational guide separate from automated results; never treat a rubric summary or benchmark label as a safety certification.
