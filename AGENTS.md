@@ -36,3 +36,4 @@ use the editor.
 - Validate model output using the shared discriminated contract; an unavailable service is not a negative contact prediction.
 - Share workspace presentation across overview and library routes; model documentation belongs to the integrations route.
 - Keep the sourced SATT educational guide separate from automated results; never treat a rubric summary or benchmark label as a safety certification.
+- Route clip deletion through the shared owner-checked deletion helper and existing RLS client; delete storage before the row so cleanup failures remain retryable, while review-only deletion preserves footage.
