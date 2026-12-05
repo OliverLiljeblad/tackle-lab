@@ -37,3 +37,6 @@ use the editor.
 - Share workspace presentation across overview and library routes; model documentation belongs to the integrations route.
 - Keep the sourced SATT educational guide separate from automated results; never treat a rubric summary or benchmark label as a safety certification.
 - Route clip deletion through the shared owner-checked deletion helper and existing RLS client; delete storage before the row so cleanup failures remain retryable, while review-only deletion preserves footage.
+- Keep AI SATT observations behind the authenticated server function and the strict shared review contract (no score, rating or verdict fields); they are separate from GRAZE and ViViT results. Why: an unvalidated model must not look like an assessment.
+- Sample review frames in the browser and send only those to the model; model calls go through `@lovable.dev/ai-gateway` in a `*.server.ts` helper. Why: the model accepts images, and private video files stay in storage.
+- Review-only deletion clears every review record on a clip (notes and AI observations). Why: coaches expect one control for all review data.

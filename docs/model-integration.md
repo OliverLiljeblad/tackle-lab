@@ -48,3 +48,11 @@ The app repository can be created and synchronized from Lovable **Project settin
 - Test a known positive, true negative, corrupt clip, absent service, timeout, and unsupported footage.
 - Compare predicted frame to a manually reviewed original clip; verify zero/one-based indexing.
 - Validate job failure, cancellation, retry, expiry, and duplicate completion before enabling live predictions.
+
+## AI coaching observations (separate from GRAZE and ViViT)
+A signed-in coach can request preliminary observations for one of their uploaded videos. The browser samples 16 reduced-size still frames across the clip (`src/lib/video-frames.ts`); the authenticated server function `requestSattReview` (`src/lib/satt-review.functions.ts`) checks clip ownership and sends the frames to `openai/gpt-6-astra` through Lovable AI Gateway. The video file is never sent.
+
+The model must return, for each of the six SATT criteria, an observation, a possible coaching improvement, and a footage limitation. Output is validated by `sattReviewSchema` (`src/lib/satt-review.ts`), which rejects missing or repeated criteria and any extra field such as a score or verdict. A valid review is saved in `tackle_clips.ai_review` and removed by either deletion control.
+
+This is an unvalidated general-purpose model looking at still frames. It is not a SATT score, not a safe/risky classification, and not a safety certification.
+

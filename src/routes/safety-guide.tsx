@@ -2,6 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import { ArrowRight, ArrowUpRight, CheckCircle2, AlertTriangle, ShieldCheck } from 'lucide-react';
 import { WorkspaceShell } from '@/components/workspace-shell';
 import { Button } from '@/components/ui/button';
+import { SATT_CRITERIA } from '@/lib/satt-criteria';
 import thumb from '@/assets/tacklenet/044.jpg.asset.json';
 
 export const Route = createFileRoute('/safety-guide')({
@@ -14,14 +15,7 @@ export const Route = createFileRoute('/safety-guide')({
   ] }), component: SafetyGuide,
 });
 
-const criteria = [
-  { title: 'Player control', stage: 'Before contact', cue: 'Arrive under control.', look: 'Balanced feet, hips flexed into an athletic base (the rubric describes about 45°), head, eyes, and torso up, and hands prepared behind the hips.', avoid: 'Lunging or reaching into contact, an unbalanced base, hips too high or too low, and losing sight of the target.' },
-  { title: 'Head, eyes & torso position', stage: 'At contact', cue: 'Eyes up. Chest up. Hips low.', look: 'Head up, chest open, hips low, and arms ready to engage. In the rubric’s side-view assessment, torso angle from vertical is at least the shin angle. The front of the shoulder—not the helmet—initiates contact.', avoid: 'Head-down contact, bending only at the waist, launching or leaving the feet, or striking with the helmet or facemask.' },
-  { title: 'Ascending tackle', stage: 'Contact and immediately after', cue: 'Shoulder contact. Head clear. Extend the hips.', look: 'Engage with the front of the shoulder, head to the side and clear of the target, rapid hip extension, and an upward hip angle producing an ascending action. The rubric reviews roughly 3–6 frames after contact. Its horizontal-tackle variation distinguishes head placement toward the back/near side from the front/leading side.', avoid: 'Helmet contact, no hip extension, incomplete arm engagement, or only a level/downward action instead of the assessed ascending technique.' },
-  { title: 'Upward arm rip', stage: 'Immediately after contact', cue: 'Wrap and secure.', look: 'Rapid, full upward arm action from the prepared position, a strong squeeze, and quick control of the target’s torso or hips. The rubric reviews roughly 6–10 frames after contact; its horizontal variation emphasizes securing the torso or hips.', avoid: 'Slow or partial arm action, no squeeze, or reaching without securing the target.' },
-  { title: 'Leg drive', stage: 'Through contact', cue: 'Drive for five.', look: 'Maintain leg drive for five short steps through contact in the assessed dummy drill, rather than stopping at impact. The horizontal variation also evaluates a prompt, controlled spiral of the target to the ground.', avoid: 'Feet stopping on contact, starting leg drive late, taking only one or two steps, or no controlled finish to the drill.' },
-  { title: 'Finish position', stage: 'End of the dummy drill', cue: 'Finish in control, feet engaged.', look: 'For this stationary-dummy assessment: chest on top of the target in a plank-like position, knees off the ground, and toes engaged with the surface.', avoid: 'Bouncing over or rolling off the dummy, dropping straight to the knees, or finishing with feet disengaged. This is a drill-specific criterion—not an instruction to land on a live opponent.' },
-];
+const criteria = SATT_CRITERIA;
 
 function SafetyGuide() {
   return <WorkspaceShell active="safety"><main className="workspace-main"><div className="page-heading"><div><div className="eyebrow">COACHING REFERENCE · SATT</div><h1>Tackle safety guide</h1><p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">Six technique components for reviewing a controlled, frontside American football tackle.</p></div><Button variant="outline" asChild><Link to="/">Review footage<ArrowRight/></Link></Button></div>

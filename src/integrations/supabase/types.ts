@@ -16,6 +16,7 @@ export type Database = {
     Tables: {
       tackle_clips: {
         Row: {
+          ai_review: Json | null
           created_at: string
           duration_seconds: number
           id: string
@@ -26,6 +27,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          ai_review?: Json | null
           created_at?: string
           duration_seconds?: number
           id?: string
@@ -35,6 +37,7 @@ export type Database = {
           user_id?: string
         }
         Update: {
+          ai_review?: Json | null
           created_at?: string
           duration_seconds?: number
           id?: string

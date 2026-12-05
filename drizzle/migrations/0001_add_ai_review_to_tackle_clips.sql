@@ -1,0 +1,2 @@
+ALTER TABLE public.tackle_clips ADD COLUMN ai_review jsonb;
+ALTER TABLE public.tackle_clips ADD CONSTRAINT tackle_clips_ai_review_size CHECK (ai_review IS NULL OR octet_length(ai_review::text) <= 60000);
