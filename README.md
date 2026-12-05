@@ -1,3 +1,13 @@
+# TackleLab
+
+Private American football video review for coaches, with a placeholder for GRAZE first-contact analysis on a separate GPU service.
+
+Research references:
+- https://github.com/kddresearch/TackleStudy_CVSports_GRAZE
+- https://github.com/AhsanZaidi12/tacklestudy_vivit
+
+See [model integration](docs/model-integration.md) for the proposed job contract, current functionality, limitations, and later ViViT requirements. GRAZE is not deployed; samples are illustrative, not predictions.
+
 # Welcome to your Lovable project
 
 This project was built with [Lovable](https://lovable.dev).

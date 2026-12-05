@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep GPU inference behind the authenticated first-contact adapter; the web runtime must not execute Python or CUDA.
+- Store uploaded videos in private owner-scoped storage and clip rows; research samples remain explicitly illustrative and are never inference results.
+- Validate model output using the shared discriminated contract; an unavailable service is not a negative contact prediction.
+- Share workspace presentation across overview and library routes; model documentation belongs to the integrations route.

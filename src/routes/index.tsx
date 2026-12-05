@@ -1,23 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import { VideoWorkspace } from '@/components/video-workspace';
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({ meta: [
+    { title: 'TackleLab — First-contact video review' },
+    { name: 'description', content: 'Privately upload American football practice clips and review first-contact events with a GRAZE-ready coach workspace.' },
+    { property: 'og:title', content: 'TackleLab — First-contact video review' },
+    { property: 'og:description', content: 'A clearer picture of every tackle. Private video review for coaches.' },
+    { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
+  ] }),
+  component: VideoWorkspace,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
