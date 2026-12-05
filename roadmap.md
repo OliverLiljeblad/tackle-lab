@@ -10,3 +10,5 @@
 - [x] Add a sourced six-component SATT safety guide with practical coaching cues and limits.
 - [x] Check all six guide sections on desktop/mobile, return to working playback, and confirm the create-account form is available; email confirmation delivery was not retested.
 - [x] Add AI coaching observations for uploaded videos (six SATT criteria: observation, possible improvement, footage limitation; no score or certification); verified as a test coach with clip 044: generate, reload, review-only deletion, video deletion, phone layout.
+
+- [x] Add showcase dataset clip 634 with the researchers' hand-labelled contact moment (label only, not a prediction); verify playback, jump-to-contact, and phone layout.

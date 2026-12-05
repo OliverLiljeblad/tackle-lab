@@ -32,7 +32,7 @@ use the editor.
 ## Application rules
 - Keep GPU inference behind the authenticated first-contact adapter; the web runtime must not execute Python or CUDA.
 - Store uploaded videos in private owner-scoped storage and clip rows; public research samples must be labeled as dataset footage and are never inference results.
-- Public dataset samples use attributed CDN video assets and the same real video player as private uploads; keep dataset annotations separate from model predictions.
+- Public dataset samples use attributed CDN video assets and the same real video player as private uploads; keep dataset annotations separate from model predictions. Sample metadata and labelled contact frames live in `src/lib/dataset-samples.ts`; exactly one sample is the default showcase.
 - Validate model output using the shared discriminated contract; an unavailable service is not a negative contact prediction.
 - Share workspace presentation across overview and library routes; model documentation belongs to the integrations route.
 - Keep the sourced SATT educational guide separate from automated results; never treat a rubric summary or benchmark label as a safety certification.
