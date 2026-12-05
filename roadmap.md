@@ -12,3 +12,4 @@
 - [x] Add AI coaching observations for uploaded videos (six SATT criteria: observation, possible improvement, footage limitation; no score or certification); verified as a test coach with clip 044: generate, reload, review-only deletion, video deletion, phone layout.
 
 - [x] Add showcase dataset clip 634 with the researchers' hand-labelled contact moment (label only, not a prediction); verify playback, jump-to-contact, and phone layout.
+- [x] Show the dataset's six hand-rated SATT ratings on sample clips as dataset labels (no total, no safe/risky label); verify on desktop and phone.
