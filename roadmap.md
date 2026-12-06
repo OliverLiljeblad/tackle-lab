@@ -1,4 +1,5 @@
 # First-contact review
+- [x] Add private coach-entered SATT ratings per clip, independent of AI observations; verified with a temporary coach: real AI coexistence, library return, reload, export, cancellation, review-only deletion, retained playback, video deletion, and phone layout.
 - [x] Add confirmed video-and-review deletion and review-only deletion from review and library; explain existing retention and backup limits; verify cancellation, persisted review removal, retained playback, storage deletion, reload, and mobile/desktop with a temporary coach account.
 - [x] Build video review workspace, uploads, and clip review.
 - [x] Add an honest GRAZE placeholder and document the GPU-service contract.

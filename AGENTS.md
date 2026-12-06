@@ -39,4 +39,5 @@ use the editor.
 - Route clip deletion through the shared owner-checked deletion helper and existing RLS client; delete storage before the row so cleanup failures remain retryable, while review-only deletion preserves footage.
 - Keep AI SATT observations behind the authenticated server function and the strict shared review contract (no score, rating or verdict fields); they are separate from GRAZE and ViViT results. Why: an unvalidated model must not look like an assessment.
 - Sample review frames in the browser and send only those to the model; model calls go through `@lovable.dev/ai-gateway` in a `*.server.ts` helper. Why: the model accepts images, and private video files stay in storage.
-- Review-only deletion clears every review record on a clip (notes and AI observations). Why: coaches expect one control for all review data.
+- Review-only deletion clears every review record on a clip (notes, AI observations, and coach ratings) using the shared clearedClipReview payload. Why: coaches expect one control for all review data.
+- Keep coach-entered ratings in a separate clip field with the shared six-criterion 0–3-or-null contract, owner-scoped saves, and separate export attribution. Why: human judgments must never become AI output or dataset annotations.

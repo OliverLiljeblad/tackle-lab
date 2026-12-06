@@ -17,6 +17,7 @@ export type Database = {
       tackle_clips: {
         Row: {
           ai_review: Json | null
+          coach_ratings: Json | null
           created_at: string
           duration_seconds: number
           id: string
@@ -28,6 +29,7 @@ export type Database = {
         ComputedFields: never
         Insert: {
           ai_review?: Json | null
+          coach_ratings?: Json | null
           created_at?: string
           duration_seconds?: number
           id?: string
@@ -38,6 +40,7 @@ export type Database = {
         }
         Update: {
           ai_review?: Json | null
+          coach_ratings?: Json | null
           created_at?: string
           duration_seconds?: number
           id?: string
